@@ -2,17 +2,17 @@
 C:\Program Files\Android\Android Studio\gradle
 フォルダ内にあるバージョンに合わせる
 
-DungeonRPG\gradle\wrapper\gradle-wrapper.properties
---------------------------------------------------------
+- DungeonRPG\gradle\wrapper\gradle-wrapper.properties
+```ini
 distributionBase=GRADLE_USER_HOME
 distributionPath=wrapper/dists
 distributionUrl=https\://services.gradle.org/distributions/gradle-4.6-all.zip
 zipStoreBase=GRADLE_USER_HOME
 zipStorePath=wrapper/dists
-----------------------------------------------------------
+```
 
-DungeonRPG\build.gradle
------------------------------------------------------------------
+- DungeonRPG\build.gradle
+```Groovy
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
 
 buildscript {
@@ -40,10 +40,11 @@ allprojects {
 task clean(type: Delete) {
     delete rootProject.buildDir
 }
-------------------------------------------------------------------
+```
 
-DungeonRPG\app\build.gradle
-----------------------------------------------------------------------
+- DungeonRPG\app\build.gradle
+
+```Groovy
 apply plugin: 'com.android.application'
 
 android {
@@ -72,11 +73,11 @@ dependencies {
     androidTestImplementation 'com.android.support.test:runner:1.0.2'
     androidTestImplementation 'com.android.support.test.espresso:espresso-core:3.0.2'
 }
-----------------------------------------------------------------------
+```
 
-DungeonRPG\app\src\main\AndroidManifest.xml
+- DungeonRPG\app\src\main\AndroidManifest.xml
 「okdya.dungeonrpg」に合わせるように気を付ける
----------------------------------------------------------------------------
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <manifest 
     xmlns:android="http://schemas.android.com/apk/res/android"
@@ -99,8 +100,7 @@ DungeonRPG\app\src\main\AndroidManifest.xml
     </application>
 
 </manifest>
---------------------------------------------------------------------------------
-
+```
 
 git管理下に置く場合は適当なアプリを作成し、gitセットアップ
 作成された.gitignoreファイルを管理したいプロジェクト内にコピーして、コミットする。
